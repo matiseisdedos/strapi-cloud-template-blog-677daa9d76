@@ -1,0 +1,7 @@
+{
+  "collectionName": "components_common_taglines",
+  "info": { "displayName": "Tagline" },
+  "attributes": {
+    "text": { "type": "string", "required": true }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_sections_for_who_items",
+  "info": { "displayName": "For Who Item" },
+  "attributes": {
+    "audience": {
+      "type": "enumeration",
+      "enum": ["movers", "providers"],
+      "required": true
+    },
+    "h3": { "type": "string", "required": true },
+    "copy": { "type": "text" },
+    "bullets": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.bullet"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "common.button"
+    }
+  }
+}

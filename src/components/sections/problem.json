@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_sections_problems",
+  "info": { "displayName": "Problem" },
+  "attributes": {
+    "h2": { "type": "string", "required": true },
+    "introCopy": { "type": "text" },
+    "h3": { "type": "string" },
+    "problems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.bullet"
+    },
+    "solutionsBullets": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.bullet"
+    },
+    "illustration": {
+      "type": "media",
+      "allowedTypes": ["images"],
+      "multiple": false
+    }
+  }
+}

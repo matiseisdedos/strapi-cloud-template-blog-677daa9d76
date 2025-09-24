@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_sections_social_proofs",
+  "info": { "displayName": "Social Proof" },
+  "attributes": {
+    "quote": { "type": "text", "required": true },
+    "authorName": { "type": "string" },
+    "authorTitle": { "type": "string" },
+    "authorAvatar": {
+      "type": "media",
+      "allowedTypes": ["images"],
+      "multiple": false
+    }
+  }
+}

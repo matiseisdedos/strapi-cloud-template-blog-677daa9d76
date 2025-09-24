@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_common_buttons",
+  "info": { "displayName": "Button" },
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "href": { "type": "string" },
+    "newTab": { "type": "boolean", "default": false }
+  }
+}

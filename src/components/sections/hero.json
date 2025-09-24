@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_sections_heroes",
+  "info": { "displayName": "Hero" },
+  "attributes": {
+    "h1": { "type": "string", "required": true },
+    "h2": { "type": "string" },
+    "copy": { "type": "text" },
+    "metaDescription": { "type": "text" },
+    "backgroundImage": {
+      "type": "media",
+      "allowedTypes": ["images"],
+      "multiple": false
+    },
+    "primaryButton": {
+      "type": "component",
+      "repeatable": false,
+      "component": "common.button"
+    },
+    "menuLinks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.link"
+    }
+  }
+}

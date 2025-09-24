@@ -1,0 +1,43 @@
+{
+  "kind": "singleType",
+  "collectionName": "landings",
+  "info": {
+    "singularName": "landing",
+    "pluralName": "landings",
+    "displayName": "Landing",
+    "description": "Landing Portavia, compuesta por secciones como Hero, Social Proof, Problem, Solution, For Who, About y CTA"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    },
+    "sections": {
+      "type": "dynamiczone",
+      "components": [
+        "sections.hero",
+        "sections.social-proof",
+        "sections.problem",
+        "sections.solution",
+        "sections.for-who",
+        "sections.about",
+        "sections.cta"
+      ],
+      "required": true
+    }
+  }
+}

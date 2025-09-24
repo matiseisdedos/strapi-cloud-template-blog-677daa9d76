@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_sections_solution_steps",
+  "info": { "displayName": "Solution Step" },
+  "attributes": {
+    "stepNumber": { "type": "integer" },
+    "title": { "type": "string", "required": true },
+    "copy": { "type": "text" },
+    "microcopy": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.bullet"
+    }
+  }
+}

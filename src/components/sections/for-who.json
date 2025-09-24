@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_sections_for_who",
+  "info": { "displayName": "For Who" },
+  "attributes": {
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sections.for-who-item",
+      "min": 1,
+      "max": 2
+    }
+  }
+}

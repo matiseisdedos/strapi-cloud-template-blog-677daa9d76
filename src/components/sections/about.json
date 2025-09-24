@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_sections_about",
+  "info": { "displayName": "About" },
+  "attributes": {
+    "h2": { "type": "string", "required": true },
+    "copy": { "type": "richtext" },
+    "taglines": {
+      "type": "component",
+      "repeatable": true,
+      "component": "common.tagline"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "common.button"
+    }
+  }
+}
